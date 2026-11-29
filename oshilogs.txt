@@ -12,55 +12,70 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nidya =====
-[1]Nidya       |12:49:46 | 28-11-2026| login OK @gnidyaa | score=3630 rank=2111
-[1]Nidya       |12:49:46 | 28-11-2026| serverTime=2026-11-28T12:49:46.000Z local=2026-11-28T12:49:46.989Z
+[1]Nidya       |13:06:35 | 29-11-2026| login OK @gnidyaa | score=3640 rank=2133
+[1]Nidya       |13:06:35 | 29-11-2026| serverTime=2026-11-29T13:06:35.000Z local=2026-11-29T13:06:35.195Z
 --> [1]Nidya menjalankan: Claim Daily
-[1]Nidya       |12:49:47 | 28-11-2026| daily ERROR: daily http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
---> [1]Nidya menjalankan: Auto All Tasks (3 pending)
-[1]Nidya       |12:49:50 | 28-11-2026| [1/3] 70909bab (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/gnidyaa/status/2126659399532243533
-[1]Nidya       |12:49:50 | 28-11-2026| delay 10s...
-[1]Nidya       |12:50:01 | 28-11-2026| [2/3] 1d1eb12c (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/gnidyaa/status/2126659495861530089
-[1]Nidya       |12:50:01 | 28-11-2026| delay 10s...
-[1]Nidya       |12:50:15 | 28-11-2026| [3/3] a0bc0e58 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/gnidyaa/status/2126659515704757097
-[1]Nidya       |12:50:15 | 28-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nidya       |12:50:16 | 28-11-2026| [1/1] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2126625492501709 | proof=https://x.com/gnidyaa/status/2126659610357826102
+[1]Nidya       |13:06:37 | 29-11-2026| daily: OK +10 poin score=3650
+--> [1]Nidya menjalankan: Auto All Tasks (8 pending)
+[1]Nidya       |13:06:39 | 29-11-2026| [1/8] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"1a6f7aeb-132a-4d8f-8e9b-61e3b36e03a6","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702155650127 | proof=https://x.com/gnidyaa/status/2127026066581883611
+[1]Nidya       |13:06:39 | 29-11-2026| delay 10s...
+[1]Nidya       |13:06:52 | 29-11-2026| [2/8] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"1a6f7aeb-132a-4d8f-8e9b-61e3b36e03a6","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702155650127 | proof=https://x.com/gnidyaa/status/2127025919789616248
+[1]Nidya       |13:06:52 | 29-11-2026| delay 10s...
+[1]Nidya       |13:07:04 | 29-11-2026| [3/8] cf66ed7b (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/gnidyaa/status/2127026086451591472
+[1]Nidya       |13:07:04 | 29-11-2026| delay 10s...
+[1]Nidya       |13:07:16 | 29-11-2026| [4/8] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"1a6f7aeb-132a-4d8f-8e9b-61e3b36e03a6","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702155650127 | proof=https://x.com/gnidyaa/status/2127026115837829950
+[1]Nidya       |13:07:16 | 29-11-2026| delay 10s...
+[1]Nidya       |13:07:28 | 29-11-2026| [5/8] 4782e039 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/gnidyaa/status/2127026365744808563
+[1]Nidya       |13:07:28 | 29-11-2026| delay 10s...
+[1]Nidya       |13:07:40 | 29-11-2026| [6/8] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"1a6f7aeb-132a-4d8f-8e9b-61e3b36e03a6","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702155650127 | proof=https://x.com/gnidyaa/status/2127026090402225599
+[1]Nidya       |13:07:40 | 29-11-2026| delay 10s...
+[1]Nidya       |13:07:52 | 29-11-2026| [7/8] 1d1eb12c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"1a6f7aeb-132a-4d8f-8e9b-61e3b36e03a6","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702155650127 | proof=https://x.com/gnidyaa/status/2127026247706157606
+[1]Nidya       |13:07:52 | 29-11-2026| delay 10s...
+[1]Nidya       |13:08:04 | 29-11-2026| [8/8] a0bc0e58 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"1a6f7aeb-132a-4d8f-8e9b-61e3b36e03a6","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702155650127 | proof=https://x.com/gnidyaa/status/2127026370675079342
+[1]Nidya       |13:08:04 | 29-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nidya       |13:08:06 | 29-11-2026| [1/1] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"1a6f7aeb-132a-4d8f-8e9b-61e3b36e03a6","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127021556501270 | proof=https://x.com/gnidyaa/status/2127026559890523559
 --> [1]Nidya menjalankan: Watch Anime
-[1]Nidya       |12:50:17 | 28-11-2026| watch: semua video sudah completed
+[1]Nidya       |13:08:07 | 29-11-2026| watch: semua video sudah completed
 --> [1]Nidya menjalankan: Read Article
-[1]Nidya       |12:50:18 | 28-11-2026| news: 35/35 artikel selesai dibaca
-[1]Nidya       |12:50:19 | 28-11-2026| news: semua artikel sudah dibaca
+[1]Nidya       |13:08:07 | 29-11-2026| news: 35/35 artikel selesai dibaca
+[1]Nidya       |13:08:08 | 29-11-2026| mint eligibility: {"userId":"1776761158252515328","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@gnidya","status":"submitted","revision":"f90a2699-3e79-42ca-b514-eaf16829fa2d","
+[1]Nidya       |13:08:08 | 29-11-2026| news: semua artikel sudah dibaca
 --> [1]Nidya menjalankan: Quiz Anime
 --> [1]Nidya menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nidya       |12:50:20 | 28-11-2026| music ERROR: music-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-[1]Nidya       |12:50:21 | 28-11-2026| missions ERROR: missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Nidya       |13:08:09 | 29-11-2026| music: kedua misi sudah tercapai, stop
+[1]Nidya       |13:08:09 | 29-11-2026| mission music-listens-10: sudah diklaim
+[1]Nidya       |13:08:09 | 29-11-2026| mission music-minutes-30: sudah diklaim
+[1]Nidya       |13:08:09 | 29-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nidya menjalankan: Claim Missions
-[1]Nidya       |12:50:23 | 28-11-2026| missions ERROR: missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Nidya       |13:08:10 | 29-11-2026| mission music-listens-10: sudah diklaim
+[1]Nidya       |13:08:10 | 29-11-2026| mission music-minutes-30: sudah diklaim
+[1]Nidya       |13:08:10 | 29-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nidya menjalankan: Check Eligibility
 
 --- eligibility [1]Nidya ---
-  @gnidyaa | score=3630 rank=2111
-  tasks    [###############-----] 8/11
+  @gnidyaa | score=3640 rank=2133
+  tasks    [########------------] 5/13
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
-  music: ERROR music-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+  music    [#################---] 11/13
   artikel  [####################] 35/35
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nidya menjalankan: Read Manga
-[1]Nidya       |12:50:25 | 28-11-2026| manga: 0/13 chapter belum completed
+[1]Nidya       |13:08:12 | 29-11-2026| manga: 0/13 chapter belum completed
 --> [1]Nidya menjalankan: Get Gift
-[1]Nidya       |12:50:30 | 28-11-2026| gift: 3/12 belum diterima
-[1]Nidya       |12:50:31 | 28-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nidya       |12:50:34 | 28-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nidya       |12:50:38 | 28-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nidya       |13:08:14 | 29-11-2026| gift: 3/12 belum diterima
+[1]Nidya       |13:08:15 | 29-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nidya       |13:08:18 | 29-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nidya       |13:08:20 | 29-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nidya menjalankan: Setup Profile
-[1]Nidya       |12:50:41 | 28-11-2026| profile: bio="https://x.com/gnidyaa" fav=mony rewardAt=1791802546
-[1]Nidya       |12:50:41 | 28-11-2026| profile: bonus sudah diklaim, skip
+[1]Nidya       |13:08:23 | 29-11-2026| profile: bio="https://x.com/gnidyaa" fav=mony rewardAt=1791802546
+[1]Nidya       |13:08:23 | 29-11-2026| profile: bonus sudah diklaim, skip
 --> [1]Nidya menjalankan: Bind Wallet
-[1]Nidya       |12:50:41 | 28-11-2026| wallet: sudah terikat AX2HgoKbcM... (solana)
+[1]Nidya       |13:08:24 | 29-11-2026| wallet: sudah terikat AX2HgoKbcM... (solana)
 
 == RINGKASAN ==
-- Nidya: daily=- | tasks OK 1/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nidya: daily=claimed | tasks OK 7/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
